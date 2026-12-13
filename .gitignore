@@ -1,0 +1,39 @@
+# Build outputs
+bin/
+build/
+dist/
+out/
+target/
+*.class
+
+# External dependencies
+javafx-sdk-*/
+wix311/
+
+# Sensitive vault data
+*.dat
+*.dat.*
+*.spv
+*.tsv
+*.bak
+*.lock
+*.tmp
+*.log
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.jks
+
+# IDE settings
+.vscode/
+.idea/
+*.iml
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Generated screenshots
+docs/screenshots/
