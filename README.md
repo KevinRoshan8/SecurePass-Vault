@@ -33,6 +33,16 @@ of your digital privacy.**
 - Automatic vault locking and clipboard clearing.
 - Modern desktop interface with dark and light themes.
 
+## Privacy First
+
+- No cloud storage.
+- No cloud synchronization.
+- No mandatory online account.
+- No centralized credential database.
+
+Your passwords remain under your control, reducing exposure 
+to centralized database breaches.
+
 ## Security
 
 SecurePass Vault is built using established cryptographic standards.
@@ -85,23 +95,6 @@ operations and local storage.
 | HIBP API | Password exposure detection |
 | JUnit | Automated regression testing |
 | JPackage and WiX | Windows application packaging |
-
-## Installation
-
-1. Download the Windows installer using the button above.
-2. Run the installer.
-3. Launch SecurePass Vault.
-4. Create an account with a strong master password.
-
-## Privacy First
-
-- No cloud storage.
-- No cloud synchronization.
-- No mandatory online account.
-- No centralized credential database.
-
-Your passwords remain under your control, reducing exposure 
-to centralized database breaches.
 
 ## ⚠️ Security Disclaimer
 
