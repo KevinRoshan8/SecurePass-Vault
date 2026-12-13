@@ -23,12 +23,12 @@ of your digital privacy.**
 
 ## ✨ Key Features
 
-- 🔐 Secure and encrypted credential storage.
+- Secure and encrypted credential storage.
 - Password strength and entropy analysis.
 - Detection of reused and similar passwords.
 - Password exposure detection using Have I Been Pwned.
 - Cryptographically secure password generation.
-- 📊 Security dashboard with personalized recommendations.
+- Security dashboard with personalized recommendations.
 - Encrypted backup and restoration.
 - Automatic vault locking and clipboard clearing.
 - Modern desktop interface with dark and light themes.
